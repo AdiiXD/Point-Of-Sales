@@ -50,3 +50,7 @@ CREATE TABLE sale_items (
     FOREIGN KEY (sale_id) REFERENCES sales(id) ON DELETE CASCADE,
     FOREIGN KEY (product_id) REFERENCES products(id)
 );
+ALTER TABLE sales 
+ADD COLUMN diskon_persen DECIMAL(5,2) DEFAULT 0,
+ADD COLUMN total_bayar DECIMAL(10,2) NOT NULL;
+
