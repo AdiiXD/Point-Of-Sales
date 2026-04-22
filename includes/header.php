@@ -16,8 +16,8 @@
                 <a href="merchant.php">Merchant</a>
                 <a href="warehouse.php">Warehouse</a>
                 <a href="sales.php">Sales</a>
-                <a href="stock_monitor.php">📦 Monitoring Stok</a>
-                <a href="sales_journal.php">📖 Jurnal Penjualan</a>
+                <a href="stock_monitor.php">Monitoring Stok</a>
+                <a href="sales_journal.php">Jurnal Penjualan</a>
                 <a href="logout.php" class="btn-logout">Logout</a>
             <?php else: ?>
                 <a href="login.php">Login</a>
